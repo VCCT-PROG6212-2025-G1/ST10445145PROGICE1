@@ -1,0 +1,7 @@
+C:\Users\User\source\repos\ST10445145_Prog_ICE_1\ST10445145_Prog_ICE_1\bin\Debug\ST10445145_Prog_ICE_1.exe.config
+C:\Users\User\source\repos\ST10445145_Prog_ICE_1\ST10445145_Prog_ICE_1\bin\Debug\ST10445145_Prog_ICE_1.exe
+C:\Users\User\source\repos\ST10445145_Prog_ICE_1\ST10445145_Prog_ICE_1\bin\Debug\ST10445145_Prog_ICE_1.pdb
+C:\Users\User\source\repos\ST10445145_Prog_ICE_1\ST10445145_Prog_ICE_1\obj\Debug\ST10445145_Prog_ICE_1.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\ST10445145_Prog_ICE_1\ST10445145_Prog_ICE_1\obj\Debug\ST10445145_Prog_ICE_1.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\ST10445145_Prog_ICE_1\ST10445145_Prog_ICE_1\obj\Debug\ST10445145_Prog_ICE_1.exe
+C:\Users\User\source\repos\ST10445145_Prog_ICE_1\ST10445145_Prog_ICE_1\obj\Debug\ST10445145_Prog_ICE_1.pdb
